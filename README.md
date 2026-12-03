@@ -50,7 +50,7 @@ See the [Codex installation reference](https://developers.openai.com/api/referen
 
 ## Optional file access with Desktop Commander
 
-If your host lacks the file access you need, Desktop Commander is one option. For ChatGPT, Claude on the web, or another host that supports remote MCP connectors, follow the provider's [Remote Desktop Commander setup](https://desktopcommander.app/help/getting-started/what-is-desktop-commander). For a desktop host that supports local MCP, follow the [local installation guide](https://desktopcommander.app/help/local-mcp/install-claude-desktop-cowork-claude-code) or select your client from the [provider's installation options](https://desktopcommander.app/mcp/).
+If your host lacks the file access you need, Remote Desktop Commander is one option. For ChatGPT, Claude on the web, or another host that supports remote MCP connectors, follow the provider's [Remote Desktop Commander setup](https://desktopcommander.app/help/getting-started/what-is-desktop-commander). For a desktop host that supports local MCP, follow the [local installation guide](https://desktopcommander.app/help/local-mcp/install-claude-desktop-cowork-claude-code) or select your client from the [provider's installation options](https://desktopcommander.app/mcp/).
 
 Review the connector's actual access and authorize only the intended device, folder, and operation. A connection alone gives no evidence that a file was read or saved. Text-only planning, manual handoffs, and manually placing previewed Markdown files work without Desktop Commander or Python.
 
