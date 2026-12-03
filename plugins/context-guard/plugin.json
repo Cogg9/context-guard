@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "context-guard",
+  "version": "1.0.0",
+  "license": "0BSD",
+  "description": "Keep project decisions, unfinished work and the next step together with manual handoffs and user-owned Markdown.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Context Guard",
+        "shortDescription": "Project continuity guidance",
+        "category": "Productivity"
+      }
+    }
+  }
+}

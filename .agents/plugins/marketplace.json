@@ -1,0 +1,20 @@
+{
+  "name": "context-guard-local",
+  "interface": {
+    "displayName": "Context Guard Local"
+  },
+  "plugins": [
+    {
+      "name": "context-guard",
+      "source": {
+        "source": "local",
+        "path": "./plugins/context-guard"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
