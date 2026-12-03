@@ -1,10 +1,10 @@
 # Context Guard
 
-This project was created to give the ChatGPT cloud model a second brain to track your projects. You will need an MCP connector with computer access. I use Remote Desktop Commander. You can find it in the ChatGPT plugins library, or follow the instructions below.
+This project was created to give the ChatGPT cloud model and Codex a second brain to track your projects. This allows both platforms to stay aligned with your goals. You will need an MCP connector with computer access to allow Chat mode to connect to your file system. I use Remote Desktop Commander. You can find it in the ChatGPT plugins library, or follow the instructions below.
 
 Along with the second brain comes an anti-drift file with instructions that help keep your projects on track.
 
-If you paste in a lot of windows, your ChatGPT sessions will add a fingerprint to each project when invoked. The fingerprint helps keep your pasting from contaminating other projects if you accidentally paste into the wrong session.
+If you paste in a lot of windows, ChatGPT will add a fingerprint to each project when you invoke it. The fingerprint helps keep your pasting from contaminating other projects if you accidentally paste into the wrong session.
 
 Keep a project's goals, decisions, source references, unfinished work, and next step together. Context Guard is a free [Agent Skill](https://agentskills.io/specification) with seven cooperative rules and 13 blank Markdown templates for a user-owned project folder, called a Second Brain.
 
