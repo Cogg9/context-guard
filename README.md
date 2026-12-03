@@ -1,6 +1,6 @@
 # Context Guard
 
-This project was created to allow the ChatGPT cloud model to have a second brain to keep track of your projects. You will need an MCP server with computer access. I use Remote Desktop Commander. It can be found in the ChatGPT plugins library, or you can follow the instructions below.
+This project was created to give the ChatGPT cloud model a second brain to track your projects. You will need an MCP server with computer access. I use Remote Desktop Commander. You can find it in the ChatGPT plugins library, or follow the instructions below.
 
 Along with the second brain comes an anti-drift file with instructions that help keep your projects on track.
 
